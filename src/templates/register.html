@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+<body>
+    <h1>Registrate</h1>
+    <form action="{{ url_for("register_submit") }}"  method="post">
+        <p>Email: </p>
+        <input type="email" placeholder="Introduce tu email" name="email_register" id="email_register">
+        <p>Password: </p>
+        <input type="password" name="password_register" id="password_register" placeholder="Introduce tu contraseña">
+        <button type="submit">Registrate</button>
+    </form>
+    <a href="{{ url_for("login") }}">Ya tienes cuenta?</a>
+</body>
+</html>
